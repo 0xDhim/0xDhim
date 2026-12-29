@@ -20,6 +20,7 @@ Web3 builder and bounty hunter. I run nodes, build AI agent tooling, audit smart
 
 <div align="center">
 
+![Agentic Development](https://img.shields.io/badge/Agentic_Development-7C3AED?style=flat-square)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
