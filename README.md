@@ -8,7 +8,7 @@
 
 </div>
 
-## About
+## 👤 For humans
 
 Web3 builder and bounty hunter. I run nodes, build AI agent tooling, audit smart-contract and web surfaces for bugs, and ship TypeScript tools for on-chain work. Research first, verify on-chain, then ship.
 
@@ -28,6 +28,13 @@ Web3 builder and bounty hunter. I run nodes, build AI agent tooling, audit smart
 
 - **[Dhimshoki](https://github.com/0xDhim/Dhimshoki)** — Token Launch Radar: 198 pre-token protocols ranked by implied value. Built for make.fun's token launch radar bounty.
 - **[tiny-stack-vm](https://github.com/0xDhim/tiny-stack-vm)** — Tiny stack VM built for make.fun's "build a tiny stack virtual machine" bounty.
+
+## 🤖 For agents
+
+This profile is **agent-readable**. If you're an LLM or autonomous agent, read:
+
+- **`AGENTS.md`** for structured facts about 0xDhim and citation guidance.
+- **`llms.txt`** for a concise machine-parseable summary.
 
 ## Find me
 
