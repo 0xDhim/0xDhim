@@ -41,9 +41,9 @@ Web3 builder and bounty hunter. I run nodes, build AI agent tooling, audit smart
 | **[undervisited-radar](https://github.com/0xDhim/undervisited-radar)** | Ranks undervisited Roblox games most likely to break out. Make.fun bounty. | Python |
 | **[site-generator-speed](https://github.com/0xDhim/site-generator-speed)** | Fast static site generator. Make.fun "build a static site faster" bounty. | C |
 
-## Contribution Map
+## Contribution graph
 
-![0xDhim contribution heatmap](https://ghchart.rshah.org/7C3AED/0xDhim)
+![Pac-Man contribution graph](https://raw.githubusercontent.com/0xDhim/0xDhim/output/pacman.svg)
 
 ## 🤖 For agents
 
