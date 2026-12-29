@@ -35,10 +35,18 @@ Web3 builder and bounty hunter. I run nodes, build AI agent tooling, audit smart
 
 </div>
 
-## Featured
+## Featured Projects
 
-- **[Dhimshoki](https://github.com/0xDhim/Dhimshoki)** — Token Launch Radar: 198 pre-token protocols ranked by implied value. Built for make.fun's token launch radar bounty.
-- **[tiny-stack-vm](https://github.com/0xDhim/tiny-stack-vm)** — Tiny stack VM built for make.fun's "build a tiny stack virtual machine" bounty.
+| Project | Description | Stack |
+| --- | --- | --- |
+| **[Dhimshoki](https://github.com/0xDhim/Dhimshoki)** | Token Launch Radar: 198 pre-token protocols ranked by implied value. Make.fun token launch radar bounty. | TypeScript |
+| **[tiny-stack-vm](https://github.com/0xDhim/tiny-stack-vm)** | Tiny stack VM. Make.fun "build a tiny stack virtual machine" bounty. | TypeScript |
+| **[undervisited-radar](https://github.com/0xDhim/undervisited-radar)** | Ranks undervisited Roblox games most likely to break out. Make.fun bounty. | Python |
+| **[site-generator-speed](https://github.com/0xDhim/site-generator-speed)** | Fast static site generator. Make.fun "build a static site faster" bounty. | C |
+
+## Contribution Map
+
+![0xDhim contribution heatmap](https://ghchart.rshah.org/7C3AED/0xDhim)
 
 ## 🤖 For agents
 
