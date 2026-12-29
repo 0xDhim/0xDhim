@@ -71,7 +71,6 @@ const dom = new JSDOM('<!DOCTYPE html><html><body><canvas id="c"></canvas></body
 globalThis.window = dom.window;
 globalThis.self = dom.window;
 globalThis.document = dom.window.document;
-globalThis.navigator = dom.window.navigator;
 const { PacmanRenderer } = await import('pacman-contribution-graph');
 const canvas = dom.window.document.getElementById('c');
 
