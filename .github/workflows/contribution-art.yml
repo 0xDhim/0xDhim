@@ -25,6 +25,7 @@ jobs:
       - name: Generate Pac-Man
         env:
           OWNER: ${{ github.repository_owner }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           npm install --no-save pacman-contribution-graph jsdom
           node scripts/gen-pacman.mjs
