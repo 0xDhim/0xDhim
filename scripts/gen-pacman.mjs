@@ -78,6 +78,7 @@ const canvas = dom.window.document.getElementById('c');
 // element has an `id` attribute and `outputFormat: 'svg'` is passed.
 canvas.setAttribute('id', 'pacman-canvas');
 
+let capturedSvg = '';
 const renderer = new PacmanRenderer({
   canvas,
   contributionData: weeks,
@@ -85,11 +86,25 @@ const renderer = new PacmanRenderer({
   outputFormat: 'svg',
   gameSpeed: 1,
   enableSounds: false,
+  svgCallback: (svg) => {
+    console.log(`svgCallback received svg length: ${svg ? svg.length : 0}`);
+    capturedSvg = svg ?? '';
+  },
+  gameOverCallback: () => {
+    console.log(`gameOverCallback: svg empty = ${!capturedSvg}, svg length = ${capturedSvg.length}`);
+  },
 });
 
-await renderer.start();
+try {
+  await renderer.start();
+} catch (error) {
+  console.error('renderer.start() failed:', error);
+  throw error;
+}
+console.log(`after renderer.start(): captured svg empty = ${!capturedSvg}, captured svg length = ${capturedSvg.length}`);
 
-const svg = renderer.getSVG?.() ?? canvas.outerHTML;
+const svg = capturedSvg || renderer.getSVG?.() || canvas.outerHTML;
+console.log(`final svg length: ${svg ? svg.length : 0}`);
 if (!svg || !svg.includes('<svg')) {
   console.error('Renderer did not produce SVG output');
   process.exit(1);
