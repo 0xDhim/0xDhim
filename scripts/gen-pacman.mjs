@@ -1,5 +1,4 @@
 import fs from 'node:fs';
-import { PacmanRenderer } from 'pacman-contribution-graph';
 import { JSDOM } from 'jsdom';
 
 const owner = process.env.OWNER;
@@ -69,6 +68,11 @@ const weeks = calendar.weeks.map((week) => ({
 }));
 
 const dom = new JSDOM('<!DOCTYPE html><html><body><canvas id="c"></canvas></body></html>');
+globalThis.window = dom.window;
+globalThis.self = dom.window;
+globalThis.document = dom.window.document;
+globalThis.navigator = dom.window.navigator;
+const { PacmanRenderer } = await import('pacman-contribution-graph');
 const canvas = dom.window.document.getElementById('c');
 
 // Force the renderer to emit SVG — the library picks SVG when the canvas
