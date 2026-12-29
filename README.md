@@ -6,9 +6,10 @@
 
 **Web3 · AI agents · node running · bug bounty**
 
-![4+ years on GitHub](https://img.shields.io/badge/GitHub-4%2B_years-181717?style=flat-square&logo=github&logoColor=white)
-![17 public repos](https://img.shields.io/badge/Repos-17-0A1F33?style=flat-square)
-![1 pull request](https://img.shields.io/badge/Pull_Requests-1-7C3AED?style=flat-square)
+![On GitHub since 2022](https://img.shields.io/badge/GitHub-since_2022-181717?style=flat-square&logo=github&logoColor=white)
+![Public repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2F0xDhim&query=%24.public_repos&label=Repos&color=0A1F33&style=flat-square)
+![Pull requests](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%3A0xDhim%2Btype%3Apr&query=%24.total_count&label=Pull_Requests&color=7C3AED&style=flat-square)
+![Followers](https://img.shields.io/github/followers/0xDhim?label=Followers&color=E1306C&style=flat-square)
 
 [![Website](https://img.shields.io/badge/Website-dhimlabs.pages.dev-0A1F33?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dhimlabs.pages.dev/)
 
