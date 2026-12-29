@@ -24,16 +24,12 @@ Web3 builder and bounty hunter. I run nodes, build AI agent tooling, audit smart
 - 🐛 **Bug bounty** — web & API security testing, reproducible reports with proof
 - 🏆 **Bounties** — Make.fun builder bounties, agent tasks, paid challenges
 
-<div align="center">
+## Tech Stack & Tools
 
-![Agentic Development](https://img.shields.io/badge/Agentic_Development-7C3AED?style=flat-square)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-
-</div>
+| Category | Technologies |
+| --- | --- |
+| **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) |
+| **Focus** | ![Agentic Development](https://img.shields.io/badge/Agentic_Development-7C3AED?style=flat-square) ![Web3](https://img.shields.io/badge/Web3-0A1F33?style=flat-square) ![AI Agents](https://img.shields.io/badge/AI_Agents-7C3AED?style=flat-square) ![Node Running](https://img.shields.io/badge/Node_Running-339933?style=flat-square) ![Bug Bounty](https://img.shields.io/badge/Bug_Bounty-E1306C?style=flat-square) |
 
 ## Featured Projects
 
