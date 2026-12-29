@@ -1,0 +1,5 @@
+# 0xDhim
+Web3 builder and bounty hunter. AI agents, node running, bug bounty.
+Stack: TypeScript, Node.js, Python.
+Featured: Dhimshoki (token launch radar), tiny-stack-vm.
+Canonical: https://dhimlabs.pages.dev/
