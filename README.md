@@ -1,8 +1,14 @@
 <div align="center">
 
+![Web3, AI agents, node running, bug bounty](https://capsule-render.vercel.app/api?type=waving&height=160&color=0:0A1F33,50:7C3AED,100:E1306C&text=Web3%20%C2%B7%20AI%20agents%20%C2%B7%20node%20running%20%C2%B7%20bug%20bounty&fontColor=ffffff&fontSize=28&fontAlignY=38)
+
 # 0xDhim
 
 **Web3 · AI agents · node running · bug bounty**
+
+![4+ years on GitHub](https://img.shields.io/badge/GitHub-4%2B_years-181717?style=flat-square&logo=github&logoColor=white)
+![17 public repos](https://img.shields.io/badge/Repos-17-0A1F33?style=flat-square)
+![1 pull request](https://img.shields.io/badge/Pull_Requests-1-7C3AED?style=flat-square)
 
 [![Website](https://img.shields.io/badge/Website-dhimlabs.pages.dev-0A1F33?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dhimlabs.pages.dev/)
 
@@ -42,5 +48,8 @@ This profile is **agent-readable**. If you're an LLM or autonomous agent, read:
 - **`llms.txt`** for a concise machine-parseable summary.
 
 ## Find me
+
+[![Email](https://img.shields.io/badge/Email-dhimastandreas%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:dhimastandreas@gmail.com)
+[![X](https://img.shields.io/badge/X-%40dhimast10-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/dhimast10)
 
 🌐 [dhimlabs.pages.dev](https://dhimlabs.pages.dev/) — DhimLabs: products, services, and lab standards.
