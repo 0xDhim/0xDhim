@@ -20,6 +20,8 @@ no trust-me screenshots.
 ## Re-run it yourself (Python 3, stdlib only, no keys, read-only)
 
 ```bash
+cd screening-samples   # if you cloned the 0xDhim profile repo
+
 # 1) Live token/contract screen (any EVM chain, any public RPC)
 python3 tools/token_screen.py \
   --rpc https://eth-mainnet.public.blastapi.io \

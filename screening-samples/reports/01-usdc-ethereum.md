@@ -9,6 +9,7 @@
 ## Re-run
 
 ```bash
+cd screening-samples   # from the 0xDhim profile repo root
 python3 tools/token_screen.py \
   --rpc https://eth-mainnet.public.blastapi.io \
   --address 0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48

@@ -8,6 +8,7 @@
 ## Re-run
 
 ```bash
+cd screening-samples   # from the 0xDhim profile repo root
 git clone https://github.com/Uniswap/v2-core.git
 git -C v2-core checkout 6a9e7c97860676e0992f22a49665760444c1cdf5
 python3 tools/repo_screen.py ./v2-core
