@@ -1,0 +1,28 @@
+{
+  "tool": "0xDhim token_screen.py v1 (screening, not a full audit)",
+  "chain_id": 1,
+  "block_number": 26759351,
+  "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+  "has_code": true,
+  "bytecode_size_bytes": 2186,
+  "bytecode_sha256": "c1bcd4dc4f30c4dcf6c9fe462abeaf2efefc065dcb4dec74996e471f1ce219b4",
+  "erc20": {
+    "name": "USD Coin",
+    "symbol": "USDC",
+    "decimals": 6,
+    "total_supply_raw": 46579020503465931,
+    "total_supply_human": 46579020503.465935
+  },
+  "owner": "0xfcb19e6a322b27c06842a71e8c725399f049ae3a",
+  "paused": false,
+  "proxy": {
+    "eip1967_implementation": null,
+    "eip1967_admin": null,
+    "eip1967_beacon": null,
+    "implementation_fn": null,
+    "admin_fn": null
+  },
+  "flags": [
+    "OWNER_SET: privileged owner() present \u2014 check what it can do in source"
+  ]
+}

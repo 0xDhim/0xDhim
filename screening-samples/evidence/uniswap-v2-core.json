@@ -1,0 +1,74 @@
+{
+  "tool": "0xDhim repo_screen.py v1 (screening, not a full audit)",
+  "repo_path_basename": "v2-core",
+  "text_files_scanned": 24,
+  "lines_of_text": 1330,
+  "files_by_extension": {
+    ".sol": 12,
+    ".ts": 5,
+    ".json": 4,
+    ".yml": 2,
+    ".md": 1
+  },
+  "license_files": [
+    "LICENSE"
+  ],
+  "ci_workflows": [
+    ".github/workflows/CI.yml"
+  ],
+  "dependency_manifests": [
+    "package.json"
+  ],
+  "test_files": 6,
+  "solidity_pragmas": {
+    "=0.5.16": 7,
+    ">=0.5.0": 5
+  },
+  "pattern_hits": {
+    "delegatecall": {
+      "count_capped": 0,
+      "locations": []
+    },
+    "selfdestruct": {
+      "count_capped": 0,
+      "locations": []
+    },
+    "tx_origin": {
+      "count_capped": 0,
+      "locations": []
+    },
+    "assembly": {
+      "count_capped": 2,
+      "locations": [
+        "contracts/UniswapV2Factory.sol:30",
+        "contracts/UniswapV2ERC20.sol:26"
+      ]
+    },
+    "unchecked_call": {
+      "count_capped": 1,
+      "locations": [
+        "contracts/UniswapV2Pair.sol:45"
+      ]
+    },
+    "only_owner_gate": {
+      "count_capped": 0,
+      "locations": []
+    },
+    "mint_function": {
+      "count_capped": 2,
+      "locations": [
+        "contracts/UniswapV2Pair.sol:110",
+        "contracts/interfaces/IUniswapV2Pair.sol:45"
+      ]
+    },
+    "todo_fixme": {
+      "count_capped": 0,
+      "locations": []
+    },
+    "secret_shaped": {
+      "count_capped": 0,
+      "locations": []
+    }
+  },
+  "note": "Hits are triage leads, not confirmed findings. Secret-shaped hits show location only."
+}
